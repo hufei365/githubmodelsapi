@@ -1,0 +1,69 @@
+{
+  "name": "github-models-demo",
+  "version": "1.0.0",
+  "description": "GitHub Models API 的 Node.js 演示项目 - 包含完整的速率限制管理",
+  "main": "demo.js",
+  "type": "module",
+  "scripts": {
+    "start": "node main.js",
+    "demo": "node main.js",
+    "examples": "node use-example.js",
+    "config:free": "node main.js",
+    "config:pro": "node main.js",
+    "config:business": "node main.js",
+    "config:enterprise": "node main.js",
+    "config:batch": "node main.js",
+    "no-limits": "node main.js",
+    "test-limits": "node main.js",
+    "setup": "cp .env.example .env && echo 'Please edit .env file with your configuration'",
+    "check-env": "node check-env.js"
+  },
+  "keywords": [
+    "github-models",
+    "ai",
+    "openai",
+    "llm",
+    "nodejs",
+    "demo",
+    "rate-limiting",
+    "api-management",
+    "copilot",
+    "automation"
+  ],
+  "author": "hufei",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "openai": "^4.67.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/github-models-demo"
+  },
+  "files": [
+    "main.js",
+    "config.example.js",
+    "use-example.js",
+    "README.md",
+    ".env.example",
+    ".github/"
+  ],
+  "config": {
+    "github-models": {
+      "defaultTier": "free",
+      "enableRateLimiting": true,
+      "respectLimits": true
+    }
+  },
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/your-username"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/github-models-demo/issues"
+  },
+  "homepage": "https://github.com/your-username/github-models-demo#readme"
+}
